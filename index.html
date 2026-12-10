@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <title>NV×ESPORT | Tournament Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">NV</span><span>NV<span class="cyan">×</span>ESPORT<small>TOURNAMENT ARENA</small></span></a>
+  <nav><a href="#tournaments">Tournaments</a><a href="#how">How to play</a><a href="#contact">Contact</a></nav>
+  <div class="auth-actions"><button class="btn btn-ghost" id="loginOpen">Log in</button><button class="btn btn-primary" id="registerOpen">Join now</button><button class="btn btn-ghost hidden" id="logoutBtn">Log out</button></div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow"><i></i> INDIA'S COMMUNITY ESPORTS PLATFORM</span>
+    <h1>PLAY HARD.<br><span class="gradient">WIN BIG.</span></h1>
+    <p>Enter the arena. Compete in Free Fire and BGMI tournaments, climb the leaderboard and prove your squad is the best.</p>
+    <div class="hero-actions"><a class="btn btn-primary btn-large" href="#tournaments">Explore tournaments ↗</a><a class="btn btn-ghost btn-large" href="#how">How it works</a></div>
+    <div class="hero-stats"><div><b>2</b><small>GAMES</small></div><div><b>24/7</b><small>COMMUNITY</small></div><div><b>100%</b><small>COMPETITIVE</small></div></div>
+  </div>
+  <div class="hero-art"><div class="ring ring-one"></div><div class="ring ring-two"></div><div class="hero-emblem">NV<span>×</span><small>ESPORT</small></div><div class="float-tag tag-top">#ENTER THE ARENA</div><div class="float-tag tag-bottom">YOUR SQUAD. YOUR LEGACY.</div></div>
+</section>
+
+<section class="ticker"><span>FREE FIRE</span> ✦ <span>BGMI</span> ✦ <span>COMPETE</span> ✦ <span>CONQUER</span> ✦ <span>FREE FIRE</span> ✦ <span>BGMI</span></section>
+
+<section class="section" id="tournaments">
+  <div class="section-head"><div><span class="eyebrow">FIND YOUR BATTLE</span><h2>UPCOMING <span class="cyan">TOURNAMENTS</span></h2></div><button class="btn btn-ghost" id="refreshBtn">↻ Refresh</button></div>
+  <div id="tournamentGrid" class="tournament-grid"><div class="loading">Loading tournaments…</div></div>
+</section>
+
+<section class="section how-section" id="how">
+  <span class="eyebrow">THREE STEPS TO GLORY</span><h2>HOW TO <span class="cyan">PLAY</span></h2>
+  <div class="steps"><article><b>01</b><h3>Create account</h3><p>Register with your email and create your player profile.</p></article><article><b>02</b><h3>Join a match</h3><p>Choose your game, enter your in-game name and UID, then pay the entry fee if required.</p></article><article><b>03</b><h3>Enter the arena</h3><p>Find your match details in My Matches when the organizer publishes them.</p></article></div>
+</section>
+
+<section class="section contact" id="contact"><div><span class="eyebrow">NEED HELP?</span><h2>READY TO <span class="cyan">COMPETE?</span></h2><p>Questions about registration or tournaments? Contact the NV×ESPORT team.</p></div><a class="btn btn-primary btn-large" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noreferrer">WhatsApp support ↗</a></section>
+</main>
+
+<footer><a class="brand" href="#"><span class="brand-mark">NV</span><span>NV<span class="cyan">×</span>ESPORT<small>TOURNAMENT ARENA</small></span></a><p>© <span id="year"></span> NV×ESPORT. Play fair. Respect every player.</p></footer>
+
+<div class="modal hidden" id="authModal"><div class="modal-card"><button class="close" id="authClose">×</button><span class="eyebrow">WELCOME TO THE ARENA</span><h2 id="authTitle">Create account</h2><form id="authForm"><label id="nameLabel">Player name<input name="name" required minlength="2" maxlength="60" autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Password<input name="password" type="password" required minlength="8" autocomplete="new-password"></label><button class="btn btn-primary full" id="authSubmit">Create account</button></form><p class="switch-auth" id="authSwitch">Already registered? <button type="button">Log in</button></p><p class="form-message" id="authMessage"></p></div></div>
+
+<div class="modal hidden" id="joinModal"><div class="modal-card"><button class="close" id="joinClose">×</button><span class="eyebrow">LOCK IN YOUR SLOT</span><h2 id="joinTitle">Join tournament</h2><form id="joinForm"><label>In-game name<input name="playerName" required maxlength="50"></label><label>Game UID<input name="gameUid" required minlength="3" maxlength="40"></label><button class="btn btn-primary full">Continue to registration</button></form><p class="form-message" id="joinMessage"></p></div></div>
+
+<div class="modal hidden" id="accountModal"><div class="modal-card wide"><button class="close" id="accountClose">×</button><span class="eyebrow">PLAYER AREA</span><h2>MY MATCHES</h2><div id="myMatches">Loading…</div></div></div>
+<div class="toast" id="toast"></div>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script src="/app.js"></script>
+</body></html>
